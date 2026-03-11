@@ -18,6 +18,7 @@
     margin: 10px 0;
 }
 .display__result{
+    text-align: right;
     margin: 10px;
 }
 

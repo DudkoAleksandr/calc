@@ -14,22 +14,62 @@ const btnMinus = document.querySelector(".btn__minus");
 const btnMultiply = document.querySelector(".btn__multiply");
 const btnResult = document.querySelector(".btn__result");
 const btnDivide = document.querySelector(".btn__divide");
+const btnAc = document.querySelector(".btn__ac");
 
-let numOne = []
-console.log(numOne);
+let numOne = "";
 
 btnOne.addEventListener("click", () => {
-  numOne.push(1)
-  resultDisplay.innerHTML = numOne
+  renderNum(1);
 });
-
 btnTwo.addEventListener("click", () => {
-  numOne = numOne + "2";
-  resultDisplay.innerHTML = numOne;
+  renderNum(2);
+});
+btnThree.addEventListener("click", () => {
+  renderNum(3);
+});
+btnFour.addEventListener("click", () => {
+  renderNum(4);
+});
+btnFive.addEventListener("click", () => {
+  renderNum(5);
+});
+btnSix.addEventListener("click", () => {
+  renderNum(6);
+});
+btnSeven.addEventListener("click", () => {
+  renderNum(7);
+});
+btnEight.addEventListener("click", () => {
+  renderNum(8);
+});
+btnNine.addEventListener("click", () => {
+  renderNum(9);
+});
+btnZero.addEventListener("click", () => {
+  renderNum(0);
 });
 
+btnPlus.addEventListener("click", () => {
+  renderNum("+");
+});
+btnMinus.addEventListener("click", () => {
+  renderNum("-");
+});
+btnMultiply.addEventListener("click", () => {
+  renderNum("*");
+});
+btnDivide.addEventListener("click", () => {
+  renderNum("/");
+});
 
-btnPlus.addEventListener('click', () => {
-  let sum = resultDisplay + resultDisplay;
-console.log(sum)
-})
+btnResult.addEventListener("click", () => {
+  resultDisplay.innerHTML = "";
+  let result = eval(numOne);
+  resultDisplay.innerHTML = result;
+  numOne = "";
+});
+
+btnAc.addEventListener("click", () => {
+  resultDisplay.innerHTML = "0";
+  numOne = "";
+});
