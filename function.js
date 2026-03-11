@@ -1,5 +1,4 @@
-function renderNum(num){
-      numOne = numOne + num;
-      resultDisplay.innerHTML = numOne;
-}
-
+// function renderNum(num){
+//       numOne = numOne + num;
+//       resultDisplay.innerHTML = numOne;
+// }
